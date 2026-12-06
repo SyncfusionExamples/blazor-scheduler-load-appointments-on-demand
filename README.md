@@ -4,40 +4,48 @@ This quick start project demonstrates how to efficiently load appointments on de
 
 ## Features
 
-* On-demand appointment loading from SQL Server database
-* Efficient data retrieval using Entity Framework Core
-* RESTful API integration with the Scheduler component
-* Database migration setup using EF Core migrations
-* CRUD operations support for appointments
+- **On-demand appointment loading** - Demonstrates how to load Scheduler appointments dynamically based on the currently visible date range.
+- **Optimized data retrieval** - Fetches only the required appointment data instead of loading the entire dataset at once.
+- **Improved performance** - Reduces initial load time and enhances Scheduler responsiveness when working with large datasets.
+- **Dynamic date range requests** - Retrieves event data automatically as users navigate between days, weeks, months, or custom views.
+- **Efficient memory utilization** - Minimizes client-side memory consumption by loading only relevant scheduling records.
+- **Remote data integration** - Connects the Scheduler to server-side APIs for on-demand appointment retrieval.
+- **Scalable scheduling solution** - Supports enterprise applications with thousands of appointments across multiple resources and date ranges.
+- **Seamless user experience** - Ensures smooth navigation and interaction while loading data in the background.
+- **Syncfusion Scheduler integration** - Showcases on-demand data loading capabilities available in the Syncfusion Blazor Scheduler component.
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0)
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## How to run the project
+
+**Visual Studio 2026**:
 
 * Checkout this project to a location in your disk.
 * Open the project (`SchedulerLoadOnDemand.csproj`) file.
 * Restore the NuGet packages.
-* Apply database migrations using the Package Manager console:
-   ```
-   PM> update-database
-   ```
-   This will create the database based on the application models. Ensure that the required EF Core packages are properly installed.
-* Run the project
+* Run the project.
 
 **Visual Studio Code**:
 
+* Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Navigate to the repository root.
+* Ensure that you are in the repository root directory where the (`SchedulerLoadOnDemand.csproj`) file is located.
+* Restore the project dependencies:
 
 ```bash
-cd blazor-scheduler-load-appointments-on-demand
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
+
 
 * Apply database migrations using the terminal:
    ```
