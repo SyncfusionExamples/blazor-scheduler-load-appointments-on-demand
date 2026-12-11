@@ -1,40 +1,67 @@
 # How to load appointments on demand in Blazor Scheduler
 
-This quick start project demonstrates how to efficiently load appointments on demand in the [Blazor Scheduler](https://www.syncfusion.com/blazor-components/blazor-scheduler), fetching data asynchronously instead of loading all records upfront to improve performance. It showcases integrating the scheduler with a SQL Server database using Entity Framework Core, handling CRUD operations with load-on-demand functionality, and reducing initial load time and network overhead for scalable scheduling applications.
+This quick start project demonstrates how to efficiently load appointments on demand in the [Blazor Scheduler](https://www.syncfusion.com/scheduler-sdk/blazor-scheduler), fetching data asynchronously instead of loading all records upfront to improve performance. It showcases integrating the scheduler with a SQL Server database using Entity Framework Core, handling CRUD operations with load-on-demand functionality, and reducing initial load time and network overhead for scalable scheduling applications.
+
+## Features
+
+- **On-demand appointment loading** - Demonstrates how to load Scheduler appointments dynamically based on the currently visible date range.
+- **Optimized data retrieval** - Fetches only the required appointment data instead of loading the entire dataset at once.
+- **Improved performance** - Reduces initial load time and enhances Scheduler responsiveness when working with large datasets.
+- **Dynamic date range requests** - Retrieves event data automatically as users navigate between days, weeks, months, or custom views.
+- **Efficient memory utilization** - Minimizes client-side memory consumption by loading only relevant scheduling records.
+- **Remote data integration** - Connects the Scheduler to server-side APIs for on-demand appointment retrieval.
+- **Scalable scheduling solution** - Supports enterprise applications with thousands of appointments across multiple resources and date ranges.
+- **Seamless user experience** - Ensures smooth navigation and interaction while loading data in the background.
+- **Syncfusion Scheduler integration** - Showcases on-demand data loading capabilities available in the Syncfusion Blazor Scheduler component.
 
 ## Prerequisites
 
-* Visual Studio 2022
-* .NET 6.0 or later
-* SQL Server Database Tools
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## Key Features
+## How to run the project
 
-* On-demand appointment loading from SQL Server database
-* Efficient data retrieval using Entity Framework Core
-* RESTful API integration with the Scheduler component
-* Database migration setup using EF Core migrations
-* CRUD operations support for appointments
+**Visual Studio 2026**:
 
-## How to Run the Project
+* Checkout this project to a location in your disk.
+* Open the project (`SchedulerLoadOnDemand.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-1. Checkout this project to your local machine
-2. Open the solution file using Visual Studio 2022
-3. Build the solution to restore the required NuGet packages
-4. Apply database migrations using the Package Manager console:
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the (`SchedulerLoadOnDemand.csproj`) file is located.
+* Restore the project dependencies:
+
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+
+* Apply database migrations using the terminal:
    ```
-   PM> update-database
+   dotnet ef database update
    ```
    This will create the database based on the application models. Ensure that the required EF Core packages are properly installed.
-5. Press `F5` to start the application
+
+Open the URL displayed in the terminal after the application starts.
 
 ## Documentation
 
 For more information, refer to the following Syncfusion Blazor documentation:
 
 * **Introduction**: https://blazor.syncfusion.com/documentation/introduction
-* **Schedule Component**: https://blazor.syncfusion.com/documentation/schedule/getting-started
-* **Load on Demand**: https://blazor.syncfusion.com/documentation/scheduler/data-binding#load-on-demand
+* **Schedule Component**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/getting-started-with-server-app
+* **Load on Demand**: https://help.syncfusion.com/scheduler-sdk/blazor/schedule/data-binding#load-on-demand
 
 ## Support
 
